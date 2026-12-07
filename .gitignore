@@ -1,0 +1,34 @@
+
+## Visual Studio
+
+.vs/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+## User-specific files
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Build results
+
+[Dd]ebugPublic/
+artifacts/
+
+## Visual Studio cache
+
+*.cache
+*.VC.db
+*.VC.VC.opendb
+
+## Temporary files
+
+[Tt]emp/
+[Tt]mp/
+*.tmp
