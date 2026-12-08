@@ -1,0 +1,20 @@
+﻿using System;
+using System.Windows.Forms;
+using TicTacToeGame;
+
+namespace _003_Tic_Tac_Toe_Game
+{
+    internal static class Program
+    {
+        /// <summary>
+        /// The main entry point for the application.
+        /// </summary>
+        [STAThread]
+        static void Main()
+        {
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+            Application.Run(new frmTicTacToeGame());
+        }
+    }
+}
